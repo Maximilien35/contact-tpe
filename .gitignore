@@ -1,0 +1,52 @@
+gitignore
+# --- Fichiers système et IDE ---
+.idea/
+*.iml
+*.ipr
+*.iws
+.DS_Store
+captures/
+.externalNativeBuild/
+.cxx/
+local.properties
+
+# --- Gradle ---
+.gradle/
+build/
+*/build/
+.navigation/
+
+# --- Android Studio / IntelliJ ---
+# Ignorer les fichiers de configuration de l'espace de travail
+.idea/workspace.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+.idea/modules.xml
+.idea/caches/
+.idea/libraries/
+
+# --- Kotlin ---
+.kotlin/
+
+# --- Fichiers de signature et de sécurité (TRES IMPORTANT) ---
+# Ne jamais committer vos clés de signature APK (.jks ou .keystore)
+*.jks
+*.keystore
+*.p12
+*.key
+key.properties
+
+# --- Logs et fichiers temporaires ---
+*.log
+*.temp
+*.tmp
+
+# --- Bundle et APK (Générés par le build) ---
+*.apk
+*.ap_
+*.aab
+*.dex
+
+# --- Google Services (Firebase) ---
+# Si vous utilisez Firebase, certains préfèrent ignorer le fichier de config
+# google-services.json
